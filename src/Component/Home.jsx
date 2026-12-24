@@ -5,7 +5,7 @@ import { Http } from "./Http";
 import { UserContext } from "./ContextAPI/context";
 
 
-import front2  from "../Component/image/banner.png"
+import front2  from "../Component/image/vegetable.jpg"
 import front1  from "../Component/image/rename1.png"
 import front3  from "../Component/image/Rename5.png"
 
@@ -162,19 +162,12 @@ export const Home = ()=>{
             <Navbar/>
             
 
-            <div className=" relative w-11/12 h-40 sm:h-96 mx-auto rounded my-10   ">
+            <div className=" relative w-11/12 h-50 sm:h-96 mx-auto rounded my-10   ">
             
-                <img className="  w-full h-full object-cover rounded"  src={p} />
+                <img className="  w-full h-full object-cover  rounded"  src={p} />
 
             
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-7 sm:size-10 absolute bg-red-800  rounded-full  text-white left-0 top-1/2 cursor-pointer" onClick={handleBack}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
-                </svg>
-            
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-7 sm:size-10 bg-red-800 rounded-full absolute right-0  text-white top-1/2 cursor-pointer" onClick={handlePlus}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
-                </svg>
-           
+               
             </div>
  
            
