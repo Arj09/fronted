@@ -42,7 +42,11 @@ export const Order = ()=>{
         </div>
 
 
-        <div className=" w-4/5 mx-auto">
+        <div className=" w-4/5 mx-auto border-2 h-10 rounded text-center p-1   ">
+            <text>Order is not available</text>
+            
+
+        
             {
                 order?.map((data, index)=>{
                     return(
@@ -53,7 +57,13 @@ export const Order = ()=>{
                                 {
                                     data.ItemStore.map((data, index)=>{
                                         return(
+                                            <>
                                             <text>{data.text}</text>
+                                            <text>{data.user_id}</text>
+                                            <text>{data.bill}</text>
+                                            
+                                            </>
+                                            
                                         )
                                     })
                                 }

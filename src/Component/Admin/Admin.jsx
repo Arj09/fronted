@@ -187,7 +187,7 @@ export const Admin = ()=>{
                     <li className=" hover:bg-red-700 p-2 rounded-md ">Product</li>
                     <li className=" hover:bg-red-700 p-2 rounded-md ">Pending Order</li>
                     <li className=" hover:bg-red-700 p-2 rounded-md ">sucessFully</li>
-                    <li  className=" hover:bg-red-700 p-2 rounded-md">Order</li> 
+                    <li  className=" hover:bg-red-700 p-2 rounded-md"><a href="/admin/order">Order</a></li> 
                     <li className="hover:bg-red-700 p-2 rounded-md ">User profile</li>
                     <li  className="hover:bg-red-700 p-2 rounded-md "><a href="/admin/unavailable">Unavailable Product</a></li>
 
